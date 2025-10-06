@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* helper for clamping text to 2 lines when tailwind line-clamp plugin isn't configured */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
